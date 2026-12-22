@@ -1,0 +1,9 @@
+{
+  "name": "my-personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive student portfolio website",
+  "scripts": {
+    "lint": "node --check script.js"
+  }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student portfolio showcasing learning, skills, and projects.">
+  <title>My Portfolio | Student Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm a <span>Student Developer</span></h1>
+        <p class="hero-text">I enjoy learning web development and turning ideas into simple, useful websites.</p>
+        <a class="button" href="#projects">Explore my work</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="code-card">
+          <p><span class="code-purple">const</span> learner = {</p>
+          <p class="indent">curious: <span class="code-green">true</span>,</p>
+          <p class="indent">learning: <span class="code-yellow">"every day"</span></p>
+          <p>};</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-card">
+        <div class="avatar" aria-hidden="true">SD</div>
+        <div>
+          <h3>Aspiring Full-Stack Developer</h3>
+          <p>I am a Bachelor of Computer Applications (BCA) student who is interested in technology and web development. I am currently learning full-stack development and building my knowledge of HTML, CSS, JavaScript, and modern web tools.</p>
+          <p>My goal is to keep improving through practice, create user-friendly projects, and learn how to collaborate with others using Git and GitHub.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>My Skills</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>HTML</h3><p>Creating clear and semantic web page structures.</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>CSS</h3><p>Styling pages with layouts and responsive design.</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>JavaScript</h3><p>Learning to add interaction and dynamic behaviour.</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Git & GitHub</h3><p>Practising version control and collaboration workflows.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">PRACTICE AND PROGRESS</p>
+        <h2>Learning Projects</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">01</div>
+          <h3>College Website</h3>
+          <p>A practice webpage using HTML structure, navigation links, and CSS styling.</p>
+          <span class="tag">HTML · CSS</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">02</div>
+          <h3>Photo Gallery</h3>
+          <p>A responsive gallery layout created while practising CSS Grid.</p>
+          <span class="tag">HTML · CSS Grid</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">03</div>
+          <h3>Portfolio Website</h3>
+          <p>This portfolio project, built to practise web design and GitHub workflow.</p>
+          <span class="tag">HTML · CSS · JavaScript</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing section">
+      <p class="eyebrow">THANK YOU FOR VISITING</p>
+      <h2>Learning something new every day.</h2>
+      <p>This portfolio will grow as I learn and complete more projects.</p>
+      <a class="button button-light" href="#home">Back to top</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> My Portfolio. Created for learning.</p>
+  </footer>
+</body>
+</html>
